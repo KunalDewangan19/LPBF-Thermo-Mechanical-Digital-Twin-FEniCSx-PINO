@@ -1,0 +1,8 @@
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+pillow>=10.0.0
+torch>=2.1.0
+neuraloperator>=2.0.0
+# FEniCSx (dolfinx, ufl, basix, petsc4py, mpi4py) should be installed via conda-forge or Docker on Linux/Colab
